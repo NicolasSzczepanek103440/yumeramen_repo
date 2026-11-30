@@ -1,0 +1,13 @@
+/* telefoon */
+body{
+    background-color: #F4EFE6;
+}
+
+/* tablet */
+@media screen and (min-width: 600px) { 
+
+}
+/* computer */
+@media screen and (min-width: 992px) { 
+    
+}
