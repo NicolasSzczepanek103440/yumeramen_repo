@@ -54,6 +54,7 @@ Hoewel wij met elkaar goed kunnen afspreken over wie wat doet en wat het (algeme
 
 * **5.** Is een teamlid klaar met zijn taken? Dan is het handig om anderen te vragen of zij hulp nodig hebben. Zo is het product niet alleen sneller af, maar er worden hierdoor ook potentiële conflicten voorkomen.
 
+<br><br>
 
 **Risico #3:** Soms is het mogelijk dat iemand niet meer aan het project kan werken vanwege ziekte, vooral in de komende periode, aangezien de weer kouder zal worden. Daardoor is het erg belangrijk om vooraf te weten wat het team moet doen in zulke gevallen.
 
