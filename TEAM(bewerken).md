@@ -7,63 +7,64 @@ Hieronder vindt u de verschillende afspraken en gedachtes die naar beide het tea
 Wij willen graag zo efficient, snel en kwalitief ons project maken en opleveren naar onze klant(en), waarbij wij oog hebben voor elk vraag en eis en ons zich daarin goed verdiepen.
  
 ## 2. Rol- en Taakverdeling 
-Uiteraard heeft elk goed development team een goed rol- en taakverdeling waarin iedereen het met elkaar eens is en hun kwaliteiten en talenten goed kunnen toepassen. Hierbij de volgende: 
+Uiteraard heeft elk goed team een goed rol- en taakverdeling waarin iedereen het met elkaar eens is met hen rol en hiermee zijn kwaliteiten en talenten goed kunnen toepassen. Hierbij de volgende:
 
-* **Scrum Master:** Nicolas Szczepanek<br>
+* <u>**Scrum Master:**</u> Nicolas Szczepanek<br>
 De teamlid met deze rol zijn verantwoordelijk voor de wekelijkse stand-ups, het projects-boord op Github en communicatie die plaatsvindt binnen het team.
 
-* **Lead Design:** Sem van Doorn, Thomas Rijsdijk<br>
+* <u>**Lead Design:**</u> Sem van Doorn, Thomas Rijsdijk<br>
 Dezegen in leiding van deze rol zijn eindverantwoordelijk voor het keuzes van visuele stijlen en UI/UX.
 
-* **Lead Git/Dev:** Musab Sever, Nicolas Szczepanek<br> De personen met de lead git/dev rol zijn eindverantwoordelijk voor het bewaken van de qualiteit van code en moet streng op PR's letten.
+* <u>**Lead Git/Dev:**</u> Musab Sever, Nicolas Szczepanek<br> De personen met de lead git/dev rol zijn eindverantwoordelijk voor het bewaken van de qualiteit van code en moet streng op PR's letten.
 
-Hoewel wij allemaal onze eigen rollen en taken hebben, betekent dit niet dat wij een ander afwijzen als zij om hulp vragen, tenzij wij een goed reden daarvoor hebben (bijvoorbeeld als wij de skills van de ander persoon niet (goed) kunnen beheren, als wij het te druk hebben met onze eigen taken en/of persoonlijke levens, enzovoort). In het algemeen geldt dat ondanks onze rollen, wij elkaar helpen bij complicaties.
+***Hoewel wij allemaal onze eigen rollen en taken hebben, betekent dit niet dat wij iemand met andere verantwoordelijkheden afwijzen als zij om hulp vragen, tenzij wij een goed reden daarvoor hebben (bijvoorbeeld als wij de vaardigheden van de ander persoon niet (goed) beheren). Kortgezegd helpen wij elkaar zoveel het tot ons beschikt.***
 
-## 3. GitHub & Code Afspraken
+## 3. Projectafspraken
 
-Het is <u>altijd</u> belangrijk om regels en afpsreken te hebben als het komt tot het werken met (web)software. Dit geldt zowel voor software (wat in dit geval GitHub is) en het werken met programmeertalen:
+Het is <u>altijd</u> belangrijk om regels en afpsreken te hebben als het komt tot het werken met (web)software, bijvoorbeeld met GitHub en dergelijk:
 
-* **Branching:** In het algemeen geldt dat niemand <u>direct</u> zijn werk naar de `main` branch stuurt. Voor dit project werken wij in losse branches die zich uiteindelijk met de `main` branch zullen mergen.
+* **Beveiliging:** Om ervoor te zorgen dat er geen onverwachtte bestanden in het repository staan is er afgesproken dat er branchbeveiligingen op het repository staan.
 
-* **Pull Requests (PR):** In dit project geldt dat een PR pas met de main branch mag worden gemergd na minimale goedkeuring van 1 teamlid. Het is ook voordelig om goed naar de vernaderingen te kijken en hierop commentaar te geven.
+* **Branching:** Als gevolg van de branchbeveiligingen geldt dat iedereen via nieuwe branches veranderingen in de main branch moeten toepassen.
+
+* **Pull Requests (PR):** In dit project geldt dat een PR pas met de main branch mag worden gemergd na een minimale goedkeuring van 1 teamlid. <u>Het is ook voordelig om goed naar de veranderingen te kijken en hierop commentaar te geven.</u>
 
 ## 4. De Pre-Mortem (Risico Analyse)
-Hoewel wij met elkaar goed kunnen afspreken over wie wat doet en wat het (algemene) plan is, kunnen er uiteraard details zijn die wij niet onder de juiste aandacht hebben genomen en daardoor problemen kunnen komen, wat naar de faling van de project kan leiden. Om te voorkomen dat dit gebeurt, hebben wij meerdere mogelijke risico's opgeschreven die ons project kan tegenkomen met daarbij de oplossingen om deze zoveel mogelijk te voorkomen:
+Hoewel wij met elkaar goed kunnen afspreken over wie wat doet en wat het (algemene) plan is, kunnen er uiteraard details zijn die wij niet onder de juiste aandacht nemen en daardoor problemen kunnen komen wat naar de faling van het project kan leiden. Om dit te voorkomen, hebben wij meerdere mogelijke risico's opgeschreven die ons project kan tegenkomen met daarbij de oplossingen en/of afspraken om dat te voorkomen:
 
 
-* **Risico 1:** Het kan uiteraard zo zijn dat wij technische problemen oplopen, bijvoorbeeld dat onze software helemaal niet wilt samenwerken met GitHub of juist dat GitHub het vreemd doet. Hierbij hebben wij de volgende oplossingen kunnen bedenken:
+**Risico #1:** Het kan uiteraard zo zijn dat wij technische problemen oplopen, bijvoorbeeld dat onze software helemaal niet wilt samenwerken met GitHub of juist dat GitHub vreemd doet. Hierbij hebben wij de volgende oplossingen kunnen bedenken:
 
-**1**. Wij helpen elkaar zoveel mogelijk om tot een uitendelijke oplossing te kunnen komen. Zodra wij geen één hebben kunnen vinden of als de mogelijkheden onvoldoende tot het opdracht zijn, nemen vij de volgende oplossing in:
+* **1**. Wij helpen elkaar zoveel wij kunnen om dit te kunnen oplossen: aangezien iedereen in het team vergelijkbare ervaringen heeft, is het hoogstwaarschijnlijk dat wij hierdoor het probleem kunnen oplossen.
 
-**2**. Wij vragen hulp bij docenten, aangezien zij veel meer ervaring en kennis over verschillende soorten software. Zodra dat niet lukt, nemen wij het laatste uitkomst in:
+* **2**. Wij vragen hulp bij externe bronnen, bijvoorbeeld personen met meer ervaring dan ons in software of bronnen op internet.
 
-**3**. Wij voeren onderzoek uit, waarbij wij hulp naar andere leerlingen vragen en online naar antwoorden zoeken, bijvoorbeeld bij tutorials.
+**Mocht het zo zijn dat ondanks deze stappen er nog steeds errors zijn, dan wordt er met de klant besproken of de functies weggehaald mogen.** Hierover moet er niet veel zorgen worden gemaakt, aangezien dit zelds gebeurt.
+<br><br>
 
+**Risico #2:** Communicatie kan al snel een project-killer zijn als er onvoldoende met elkaar wordt besproken. Daarbij is het erg belangrijk om de volgende dingen in rekening te houden:
 
-* **Risico 2:** Communicatie kan al snel een project-killer zijn als er onvoldoende met elkaar wordt besproken. Daarbij is het erg belangrijk om de volgende dingen in rekening te houden:
+* **1.** Als er veranderingen komen binnen het project, is het niet alleen erg handig, maar ook belangrijk om iedereen hierover te informeren.
 
-**1.** Als er veranderingen komen binnen het project, is het niet alleen erg handig, maar ook belangrijk om iedereen hierover te informeren.
+* **2.** Voordat iemand, of meerdere personen veranderingen willen brengen tot het project, is het cruciaal om deze aanpassingen met het gehele team goed te bespreken. Hierbij worden er verschillende dingen gevraagd, zoals: "Wilt de klant dit echt?", "Past dit bij het prototype?" en dergelijks.
 
-**2.** Voordat iemand, of meerdere personen veranderingen willen brengen tot het project, is het cruciaal om deze aanpassingen met het gehele team goed te bespreken. Hierbij worden er verschillende dingen gevraagd, zoals: "Wilt de klant dit echt?", "Past dit bij het prototype" en dergelijks.
+* **3.** Er wordt elke keer dat aan het project gewerkt wordt duidelijke afspraken gemaakt over wie wat doet waarmee iedereen het mee eens is. Dit wordt opgeschreven en geplaatst binnen de gebruikte communicatiemiddelen (bijv. Microsoft Teams en/of Discord)
 
-**3.** In het geval dat een teamlid/meerdere teamleden niet weten welke taken zij moeten uitvoeren, is het handig om een oplossing hiervoor te zoeken door bijvoorbeeld een duidelijke to-do list te maken, waarin wordt genoemd wie wat doet.
+* **4.** Het is belangrijk om de eerder benoemde communicatieplatforms in de gaten de houden, zelfs buiten werkuren.
 
-**4.** Het is belangrijk om communicatieplatforms zoals Microsoft Teams en (misschien ook) Discord in de gaten de houden indien een lid bijvoorbeeld iets wilt mededelen. Dit geldt ook buiten scholuren (**inclusief het weekend**).
+* **5.** Is een teamlid klaar met zijn taken? Dan is het handig om anderen te vragen of zij hulp nodig hebben. Zo is het product niet alleen sneller af, maar er worden hierdoor ook potentiële conflicten voorkomen.
 
-**5.** Elk teamlid houdt zich zoveel mogelijk bij wat zij moeten maken. Dit houdt in dat de scrum master doet wat de scrum master doet, de git developers doen wat zij moeten doen en zo dergelijks. Uiteraard zijn (tijdelijke) wisselingen van taken/extra taken mogelijk bij teamleden, zolang iedereen het er mee eens is en de taken eerlijk en realistisch verdeeld zijn.
+<br><br>
 
-**6.** Is een teamlid klaar met zijn taken? Dan is het handig om anderen te vragen of zij hulp nodig hebben. Zo is het product niet alleen sneller af, maar er worden hierdoor ook potentiële conflicten voorkomen.
+**Risico #3:** Soms is het mogelijk dat iemand niet meer aan het project kan werken vanwege ziekte, vooral in de komende periode, aangezien de weer kouder zal worden. Daardoor is het erg belangrijk om vooraf te weten wat het team moet doen in zulke gevallen.
 
+* **1.** Indien het teamlid informatie heeft dat nog gedeeld moet worden met andere teamleden, is het belangrijk dat zij dit met hen delen voordat zij rust nemen (als dit voor hen mogelijk is). Hierdoor is het meer gegarandeerd dat het project niet zal falen.
 
-* **Risico 3:** Soms is het mogelijk dat iemand niet meer aan het project kan werken vanwege ziekte, vooral in de komende periode, aangezien de weer kouder zal worden. Daardoor is het erg belangrijk om vooraf te weten wat het team moet doen in zulke gevallen.
+* **2.** In het geval van ziekte of dergelijks, zullen de andere leden de taken van de persoon overnemen en is de zieke in deze periode niet verantwoordelijk voor de acties van de gerelateerde personen.
 
-**1.** Indien het teamlid informatie heeft dat nog gedeeld moet worden met andere teamleden, is het belangrijk dat zij dit met hen delen voordat zij rust nemen (als dit voor hen mogelijk is). Hierdoor is het meer gegarandeerd dat het project niet zal falen.
+**Risico #4:** Het kan zo zijn dat hoewel wij het project goed hebben gepland, dat wij toch tijdsgebrek krijgen om alles in te voeren en af te krijgen. Hierbij kunnen de teamleden het beste het project niet al te groot maken en vooraf goed afpsreken met wat er wel en niet in komt te staan.
 
-**2.** In het geval van ziekte of dergelijks, zullen de andere leden de taken van de persoon overnemen en is de zieke in deze periode niet verantwoordelijk voor de acties van de gerelateerde personen.
-
-* **Risico 4:** Het kan zo zijn dat hoewel wij het project goed hebben gepland, dat wij toch tijdsgebrek krijgen om alles in te voeren en af te krijgen. Hierbij kunnen de teamleden het beste het project niet al te groot maken en vooraf goed afpsreken met wat er wel en niet in komt te staan.
-
-* **Risico 5:** Om een webapplicatie te maken is er vaak veel programmeerwerk nodig en kunnen daarbij fouten oplopen die ervoor zorgen dat (cruciale) functies niet werken, waardoor het eindproject zal falen. Om ervoor te zorgen dat alles werkt, kunnen developers na de making van een (belangrijk) element testen en ook laten testen door vrijwilligers. In beide gevallen wordt er helder gemaakt wat er goed en verkeerd gaat.
+**Risico #5:** Om een webapplicatie te maken is er vaak veel programmeerwerk nodig en kunnen daarbij fouten oplopen die ervoor zorgen dat (cruciale) functies niet werken, waardoor het eindproject zal falen. Om ervoor te zorgen dat alles werkt, kunnen developers na de making van een (belangrijk) element testen en ook laten testen door vrijwilligers. In beide gevallen wordt er helder gemaakt wat er goed en verkeerd gaat.
  
 ## 5. Consequenties 
 Mocht het zo mogelijk zijn dat één of meerdere personen zich niet aan de afspraken houden, dan kan dit worden opgelost in - stappen:
