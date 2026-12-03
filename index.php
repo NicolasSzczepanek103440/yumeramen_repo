@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
-
-require __DIR__ . '/../src/config/database.php';
+p
+require __DIR__ . 'data_connect.php';
 
 /**
  * Starterpagina: laat zien dat de PHP-server en de MySQL-verbinding werken.
