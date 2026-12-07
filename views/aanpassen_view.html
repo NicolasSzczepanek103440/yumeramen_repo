@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pas uw gerecht aan</title>
+    <link rel="stylesheet" href="../public/assets/css/aanpassen.css">
+</head>
+<body>
+    <h1>Maak je kom af</h1>
+    <form action="">
+        <p>noedels</p>
+        <div class="noedel_select_container">
+            <div class="grootte_container">
+                <input type="radio" name="noedel_grootte" id="Dik" class="grootte_check" checked>
+                <label for="Dik" class="grootte_label">Dik</label> 
+            </div>
+
+            <div class="grootte_container">
+                <input type="radio" name="noedel_grootte" id="Dun" class="grootte_check">
+                <label for="Dun" class="grootte_label">Dun</label> 
+            </div>
+        </div>
+        <p>Extra topping</p>
+        
+        <div class="topping_container">
+            <input type="checkbox" name="extra_toppings" id="extra_ei" class="topping_checkbox">
+            <p class="topping_label" for="topping_checkbox">Extra_ei</p>
+            <p class="topping_kosten">+ €1,50</p>
+        </div>
+
+        <div class="topping_container">
+            <input type="checkbox" name="extra_toppings" id="extra_ei" class="topping_checkbox">
+            <p class="topping_label" for="topping_checkbox">Extra_ei</p>
+            <p class="topping_kosten">+€1,50</p>
+        </div>
+    
+        <h1 class="prijs">€14,50</h1>
+        <button class="toevoegen">toevoegen</button>
+    </form>
+</body>
+</html>
