@@ -1,0 +1,72 @@
+body{
+    background-color: #F4EFE6;
+}
+
+.gerecht_img{
+    position: absolute;
+    left: 0;
+    top: 0;
+
+    background-color: black;
+
+    width: 100dvw;
+    height: 35dvh;
+}
+
+.gerecht_naam{
+    position: relative;
+    top: 35dvh;
+    left: 5dvw;
+    width: fit-content;
+}
+
+.gerecht_details{
+    position: relative;
+    top: 35dvh;
+    left: 5dvw;
+    font-size: clamp(1rem, 2vw, 5rem);
+
+    color: #7A8B57;
+}
+
+.gerecht_beschrijving{
+    position: relative;
+    top: 35dvh;
+    left: 5dvw;
+    width: 90dvw;
+
+    font-size: clamp(1rem, 2vw, 1.5rem);
+}
+
+.aanpassen{
+    position: relative;
+    top: 35dvh;
+    left: 5dvw;
+    background-color: white;
+
+    border: solid black 1px;
+    border-radius: 10px;
+
+    height: 5dvh;
+    width: 80dvw;
+}
+
+.prijs{
+     position: absolute;    
+    left: 5dvw;
+    bottom: 1dvh;
+}
+
+.toevoegen{
+    position: absolute;
+    right: 5dvw;
+    bottom: 2dvh;
+
+    background-color: #B7282E;
+    border-style: none;
+    border-radius: 10px;
+    color: white;
+
+    width: 50dvw;
+    height: 5dvh;
+}

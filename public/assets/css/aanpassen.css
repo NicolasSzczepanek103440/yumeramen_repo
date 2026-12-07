@@ -1,0 +1,93 @@
+body{
+    background-color: #F4EFE6;
+}
+
+.noedel_select_container{
+display: grid;
+grid-template-columns: auto auto;
+width: fit-content;
+}
+
+.grootte_container{
+    width: max-content;
+    height: max-content;
+    /* background-color: #B7282E; */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grootte_label{
+    position: absolute;
+    color: white;
+}
+
+.grootte_check{
+    appearance: none;
+    background-color: #7A8B57;
+    width: 50px;
+    height: 20px;
+
+    padding: 5px;
+    border-radius: 10px;
+    opacity: 0.5;
+}
+
+.grootte_check:checked{
+    opacity: 1;
+}
+
+.topping_container{
+    position: relative;
+    width: 90dvw;
+    height: 5dvh;
+
+    left: 2.5dvw;
+
+    border-radius: 10px;
+    box-shadow: 5px 5px  5px rgba(0, 0, 0, 0.062);
+    background-color: rgb(255, 255, 255);
+
+    margin-bottom: 10px;
+}
+
+.topping_checkbox{
+    width: 3dvh;
+    height: 3dvh;
+
+    margin-top: 1dvh;
+}
+
+.topping_label{
+    position: relative;
+    display: inline-block;
+    bottom: 1dvh;
+}
+
+.topping_kosten{
+    position: absolute;
+    display: inline-block;
+    right: 5dvw;
+}
+
+.prijs{
+     position: absolute;    
+    left: 5dvw;
+    bottom: 1dvh;
+    display: inline-block;
+}
+
+.toevoegen{
+    position: absolute;
+    right: 5dvw;
+    bottom: 2dvh;
+
+    background-color: #B7282E;
+    border-style: none;
+    border-radius: 10px;
+    color: white;
+
+    width: 50dvw;
+    height: 5dvh;
+}
