@@ -34,9 +34,6 @@ en altijd op een **telefoon**.'
 
 ### Waarschuwing: Alle beslissingen gemaakt binnen dit gedeelte zijn nog niet goedgekeurd door de klant. Alle veranderingen worden met de opdrachtgever besproken.
 
-
-**Datum:** 03/12/2026 - 07/12/2026
-
 **Afgenomen door:** Nicolas Szczepanek
 
 ### Proefpersonen
@@ -51,6 +48,7 @@ en altijd op een **telefoon**.'
 ### Resultaten per scenario
 
 ### Maarten Tacoma (P1):
+**Datum:** 03/12/2026
 
 | Scenario('s) | Geslaagd? | Tijd |
 | --- | --- | --- |
@@ -80,11 +78,12 @@ en altijd op een **telefoon**.'
 
 ### Conclusie en gemaakte keuzes
 
-conclusie
+Een aantal verzoeken worden toegevoegd, maar niet alles i.v.m. onzekerheden
 
 ---
 
 ### Senna Klijn (P2):
+**Datum:** 06/12/2026
 
 | Scenario('s) | Geslaagd? | Tijd |
 | --- | --- | --- |
@@ -110,6 +109,7 @@ De vraag van mw. Klijn wordt ingevoerd.
 ---
 
 ### Nick Wijmans (P3):
+**Datum:** 03/12/2026
 
 | Scenario('s) | Geslaagd? | Tijd |
 | --- | --- | --- |
@@ -151,6 +151,7 @@ De meeste verzoeken van mr. Wijmans kunnen definitef worden toegevoegd, maar er 
 ---
 
 ### Anoniem (P4):
+**Datum:** 07/12/2026
 
 | Scenario('s) | Geslaagd? | Tijd |
 | --- | --- | --- |
