@@ -73,4 +73,7 @@ Mocht het zo mogelijk zijn dat één of meerdere personen zich niet aan de afspr
 * Om een probleem op te kunnen lossen moet er ten allereerst worden vastgesteld wat het probleem is. Dit kan bijvoorbeeld zijn dat de teamgenoot te weinig bijdraagt.
 
 **2.** Begrip en emphatie
-* Nadat het probleem geindentificeerd werd, 
+* Nadat het probleem geindentificeerd werd, worden er afspraken gemaakt die samen overeenkomen met de wensen van de gesproken persoon en de eisen van de team
+
+**3.** Afsluiting van het gesprek
+* Aan het eind zijn beide partijen tevreden met wat zij over gesproken hebben.
