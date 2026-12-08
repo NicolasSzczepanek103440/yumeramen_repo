@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yume Ramen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hoofdkop">
+    <a class="logo" href="index.html">Yume Ramen</a>
+    <button class="menuknop" type="button" aria-label="Menu openen of sluiten" onclick="document.body.classList.toggle('menuOpen')">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+  <button class="achtergrond" type="button" aria-label="Menu sluiten" onclick="document.body.classList.remove('menuOpen')"></button>
+  <nav class="zijmenu">
+    <button class="sluiten" type="button" onclick="document.body.classList.remove('menuOpen')">Sluiten</button>
+    <a href="index.html">Home</a>
+    <a href="#producten" onclick="document.body.classList.remove('menuOpen')">Menu</a>
+    <a href="#over-ons" onclick="document.body.classList.remove('menuOpen')">Over ons</a>
+    <a href="#contact" onclick="document.body.classList.remove('menuOpen')">Contact</a>
+    <a href="winkelmand.html">Winkelmand</a>
+  </nav>
+  <section class="banner">
+    <img src="images/images.jpeg" alt="Ramen van Yume Ramen">
+    <p>Welkom bij Yume Ramen</p>
+  </section>
+  <main class="productenSectie" id="producten">
+    <h1>Onze ramen</h1>
+    <div class="producten">
+      <article class="gerecht">
+        <div class="gerechtFoto"></div>
+        <h2>Shoyu</h2>
+        <p>Heldere sojabouillon</p>
+        <strong>€ 13,50</strong>
+        <a class="knop bestelknop" href="winkelmand.html">Bestel</a>
+      </article>
+      <article class="gerecht">
+        <div class="gerechtFoto"></div>
+        <h2>Tonkotsu</h2>
+        <p>Romige varkensbouillon</p>
+        <strong>€ 14,50</strong>
+        <a class="knop bestelknop" href="winkelmand.html">Bestel</a>
+      </article>
+      <article class="gerecht">
+        <div class="gerechtFoto"></div>
+        <h2>Spicy Miso</h2>
+        <p>Pittige misobouillon</p>
+        <strong>€ 14,00</strong>
+        <a class="knop bestelknop" href="winkelmand.html">Bestel</a>
+      </article>
+      <article class="gerecht">
+        <div class="gerechtFoto"></div>
+        <h2>Veggie</h2>
+        <p>Groentebouillon, vegetarisch</p>
+        <strong>€ 13,00</strong>
+        <a class="knop bestelknop" href="winkelmand.html">Bestel</a>
+      </article>
+      <article class="gerecht">
+        <div class="gerechtFoto"></div>
+        <h2>Shio</h2>
+        <p>Lichte zoutbouillon met kip</p>
+        <strong>€ 13,50</strong>
+        <a class="knop bestelknop" href="winkelmand.html">Bestel</a>
+      </article>
+      <article class="gerecht">
+        <div class="gerechtFoto"></div>
+        <h2>Tantanmen</h2>
+        <p>Sesam, pinda en chili</p>
+        <strong>€ 15,00</strong>
+        <a class="knop bestelknop" href="winkelmand.html">Bestel</a>
+      </article>
+    </div>
+  </main>
+  <footer class="voettekst" id="footer">
+    <strong class="voettekstLogo">Yume Ramen</strong>
+    <p id="over-ons">Vers gekookte ramen, snel bij je thuis of klaar om af te halen.</p>
+    <h2>Openingstijden</h2>
+    <p>Dagelijks van 12:00 tot 22:00</p>
+    <h2 id="contact">Contact</h2>
+    <p>info@yumeramen.nl</p>
+    <p>010 123 4567</p>
+    <small>© 2026 Yume Ramen</small>
+  </footer>
+</body>
+</html>
