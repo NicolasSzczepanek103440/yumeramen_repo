@@ -50,6 +50,12 @@ width: fit-content;
     background-color: rgb(255, 255, 255);
 
     margin-bottom: 10px;
+
+    transition: 0.25s ease-out;
+}
+
+.topping_container:hover{
+    padding: 0.5vw;
 }
 
 .topping_checkbox{
@@ -71,17 +77,32 @@ width: fit-content;
     right: 5dvw;
 }
 
+.payment_container{
+    position: absolute;
+
+    bottom: 5dvw;
+    left: 0dvw;
+
+    width: 100dvw;
+    height: 10dvw;
+
+    display: flexbox;
+    justify-content: center;
+    
+}
+
 .prijs{
      position: absolute;    
     left: 5dvw;
-    bottom: 1dvh;
-    display: inline-block;
+    bottom: -4dvw;
+
+    font-size: clamp(2rem, 2vw, 5rem);
 }
 
 .toevoegen{
     position: absolute;
     right: 5dvw;
-    bottom: 2dvh;
+    bottom: 0;
 
     background-color: #B7282E;
     border-style: none;
@@ -90,4 +111,10 @@ width: fit-content;
 
     width: 50dvw;
     height: 5dvh;
+
+    font-size: clamp(1rem, 2vw, 5rem);
+}
+
+.toevoegen:hover{
+    background-color: #bb686b;
 }
