@@ -28,7 +28,7 @@ body {
 .menu_container{
   position: relative;
 
-  left: 5%;
+  left: 2.5dvw;
   height: fit-content;
   width: 90%;
 
@@ -41,8 +41,8 @@ body {
   background-color: white;
 
   margin: 10px;
-  /* width:250px; */
-  height: 250px;
+  width:40dvw;
+  height: 25dvh;
 
   border-radius: 20px;
   overflow: hidden;
@@ -61,14 +61,16 @@ body {
 }
 
 .gerecht_prijs{
-  position: absolute;
-  bottom: 25px;
+  position: relative;
+  margin-top: 2.5%;
 
-  font-size: large;
+  font-size: clamp(1rem, 2vw, 1.5rem);
 }
 
 .gerecht_beschrijving{
   color: gray;
+
+   font-size: clamp(0.75rem, 2vw, 1.5rem);
 }
 
 /* tablet */
