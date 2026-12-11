@@ -56,7 +56,30 @@ De briefing zegt dat de doelgroep "jong en oud" is, "ramenliefhebbers en nieuwe 
 | I3 | Mensen zijn bang dat de soep koud of gemorst aankomt. | 4 van de 6 interviews. |
 | I4 | Mensen willen geen extra app installeren voor één restaurant. | 20 van de 31 in de enquête. |
 | I5 | Fans willen hun vaste bestelling snel opnieuw bestellen. | 3 van de 3 fans. |
-| I6 | Bestaande bezorgapps zien er allemaal hetzelfde uit. Je proeft de sfeer van het restaurant niet. | Onze vergelijking van 5 apps. |
+| I6 | Bestaande bezorgapps zien er allemaal hetzelfde uit. Je proeft de sfeer van het restaurant niet. | Onze vergelijking van 5 apps. | 
+
+Bovendien hebben wij 4 personen een prototype laten testen: 3 personen die overeenkomen met de doelgroep en vierde persoon extra om een betere zicht te krijgen in hoe het gemiddelde persoon het website ervaart. Hiervan hebben wij het volgende ontdekt:
+
+| Code | Inzicht | Bewijs |
+|---|---|---|
+| P1 | Er kan misschien een hoofdpagina i.p.v. een overzichtspagina als allereerst | docs/testrapport.md (P1) |
+| P2 | De logo van de website kan naar de hoofdpagina leiden | docs/testrapport.md (P1) |
+| P3 | Er kan een pittigheidsmeting per gerecht als het pittig is | docs/testrapport.md (P1) |
+| P4 | Emoticons gebruiken bij de gerechten kunnen verwarrend zijn | docs/testrapport.md (P1) |
+| P5 | Een filtersysteem voor gerechten is aangeraden | docs/testrapport.md (P1) |
+| P6 | Het zou handig zijn om naar de pagina's van bepaalde gerechten te gaan als er op gedrukt wordt binnen de winkelmandpagina | docs/testrapport.md (P2) |
+| P7 | Er kan meer informatie staan op de overzichtspagina | docs/testrapport.md (P3) |
+| P8 | Meer informatie over de gerechten kan worden vertoond bij de winkelmandpagina en betaalpagina | docs/testrapport.md (3) |
+| P9 | Meer informatie over de gerechten kan worden vertoond de betaalpagina | docs/testrapport.md (P3) |
+| P10 | Het verwijderen van gerechten is aangeraden als de klant zijn bestelling wil aanpassen | docs/testrapport.md (P3) |
+| P11 | De proefpersoon vond dat er een lijst allergenen handig zou zijn als er naar een gerecht werd bekeken binnen de detailpagina | docs/testrapport.md (P3) |
+| P12 | De proefpersoon vond dat er een lijst allergenen handig zou zijn als de gerecht naar zou worden gekeken | docs/testrapport.md (P3) |
+| P13 | Het toevoegen van een invulbalkje voor kortingscodes zou misschien handig zijn | docs/testrapport.md (P3) |
+| P14 | Er kan een GPS-tracker voor de bezorger in de bestelstatuspagina staan | docs/testrapport.md (P3) |
+| P15 | De proefpersoon vindt dat de 'bestel opnieuw' knop weg kan worden gehaald | docs/testrapport.md (P4) |
+| P16 | Er wordt vertelt dat er onderaan meer informatie kan staan als de onderkant van de pagina leeg is | docs/testrapport.md (P4) |
+| P17 | Het invullen van de naam, e-mail en telefoonnummer van de klant binnen de bestelpagina zou erg handig zijn | docs/testrapport.md (P4) |
+| P18 | De naam van de kom aanpassen knop zou kunnen worden aangepast | docs/testrapport.md (P4) |
 
 ### Voor wie ontwerpen we?
 
