@@ -1,4 +1,4 @@
-# Testrapport
+# Stap 5: test
 
 Dit rapport bevat de resultaten van **Testronde 1** (Figma-prototype, week 1) en **Testronde 2**
 (live app op Plesk, week 7). Test met **externe proefpersonen**, dus niet met je eigen groepsleden,

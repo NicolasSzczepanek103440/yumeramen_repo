@@ -1,7 +1,5 @@
 # Stap 1: empathize
 
-### Achtergrond
-
 | Project | Opdrachtgever | Team |
 | --- | --- | --- |
 | Yume Ramen bezorgapp | Yume Ramen | YamYam Convenience |

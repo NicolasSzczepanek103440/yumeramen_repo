@@ -1,15 +1,27 @@
 # Stap 3: ideevorming en keuze
 
-We hebben 20 minuten lang ideeën op post-its geschreven. Daar kwamen 14 ideeën uit. Die hebben we gegroepeerd tot drie concepten.
+| Project | Opdrachtgever | Team |
+| --- | --- | --- |
+| Yume Ramen bezorgapp | Yume Ramen | YamYam Convenience |
 
-De drie concepten
-Concept A: De ticketmachine In Japan bestel je ramen vaak bij een automaat met grote knoppen. De app werkt hetzelfde: grote tegels met foto's, één tik is één gerecht. Bovenaan staat "Bestel opnieuw".
+Nadat er goed werd vastgesteld wat er met het Figma-prototype verkeerd was gegaan en de taken geprioriteerd zijn, is YamYam Convenience terug naar het tekenbord gegaan en nieuwere bepaaldheden en meerdere nieuwe stijlen gemaakt voor een nieuwe prototype dankzij niet alleen de feedback van de klant, maar ook vanwege de onderzoek op het Japanse cultuur en Westerse bezorgsites.
 
-Concept B: Bouw je eigen kom Je kiest stap voor stap: eerst de soep, dan de noedels, dan de toppings. Je ziet de kom groeien op het scherm.
+Hierbij hebben wij het volgende kunnen bedenken en vaststellen voor de site:
 
-Concept C: Gewone menulijst Een lijst zoals in de meeste bezorgapps, maar met Japanse kleuren.
+## De kleurenpalet
+![Afbeelding kleurenpalet](yume-colourpalette.jpg)
 
-Vergelijking met de eisen
+Hier ziet u bovenaan de kleurenpalet dat vastgesteld is voor het allernieuwste versie van de site. Dit is geinspireerd door traditionele Japanse kleuren zowel als de betekenissen achter enkele deze kleuren (bijv. dat rood geesten wegjaaggt).
+
+(Zie docs\projectplan\yume-ramen).
+
+## De lo-fi
+![Afbeelding wireframes (moet nog worden toegevoegd)](undefined.jpg)
+
+## De hi-fi
+![Afbeelding wireframes (moet nog worden toegevoegd)](undefined.jpg)
+
+## Vergelijking met de eisen
 Eis	A: Ticketmachine	B: Bouw je kom	C: Menulijst
 E1 uitleg gerecht (Must)	✔ tegel klapt open met uitleg	✔ uitleg per stap	✘ alleen tekstregel
 E2 max. 5 tikken (Must)	✔ 4 tikken	✘ minimaal 8 tikken	✔ 5 tikken
