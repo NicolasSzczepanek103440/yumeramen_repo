@@ -23,10 +23,10 @@ Om goed vast te kunnen stellen en te prioritizeren wat wij moeten bouwen, gebrui
 
 | Code | Eis | Prioriteit | Komt uit |
 |---|---|---|---|
-| E1 | Elk gerecht heeft een foto en uitleg in gewone woorden (smaak, pittig ja/nee). | Must | I1 |
-| E2 | Je kunt in maximaal 5 tikken een gerecht bestellen. | Must | I2 |
-| E3 | Het werkt zonder iets te installeren. | Must | I4 |
-| E4 | De app laat de Japanse sfeer zien in kleur, beeld en letters. | Must | I6, briefing |
+| E1 | Elk gerecht heeft een foto en uitleg in gewone woorden (smaak, pittig ja/nee) | Must | I1 |
+| E2 | Je kunt in maximaal 5 tikken een gerecht bestellen | Must | I2 |
+| E3 | Het werkt zonder iets te installeren | Must | I4 |
+| E4 | De app laat de Japanse sfeer zien in kleur, beeld en letters | Must | I6, briefing |
 | E5 | Het applicatie werkt minimaal op mobiel en desktop | Must | briefing |
 | E6 | Er wordt gebruik gemaakt van een database | Must | buiten scope |
 | E7 | Gebruikers kunnen in- en uitloggen (bestellen mag zonder account) | Must | buiten scope |
@@ -37,17 +37,17 @@ Om goed vast te kunnen stellen en te prioritizeren wat wij moeten bouwen, gebrui
 | E12 | De toevoegen van een navbar | Should | Inspiratie bezorgapps |
 | E13 | Een filtersysteem voor de gerechten | Should | P5 |
 | E14 | Het verwijderen van ingrediënten bij een bestelling | Should | P10 |
-| E15 | Een lijst allergenen bij elk gerecht (detialpagina) | Should | P11 |
-| E16 | Extra functies toevoegen bij gerechtpagina (bijv. mogelijkheid om drankjes toe te voegen) | Should | P2 |
+| E15 | Extra functies toevoegen bij gerechtpagina (bijv. mogelijkheid om drankjes toe te voegen) | Should | P2 |
+| E16 | Een lijst allergieën bij elk gerecht (detailpagina) | Should | P11 |
 | E17 | Kortingscodes kunnen invullen bij de invulbalkje | Could | P11 |
 | E18 | Verwijderen van emoticons (niet toepassen indien pittigheidsmeting wordt toegevoegd) | Could | P3 |
 | E19 | Lievelingsgerechten kunnen opslaan | Could | Inspiratie bezorgapps |
 | E20 | Mogelijkheid om talen te wisselen op de app | Could | P3 |
 | E21 | Meer informatie op de overzichtspagina | Could | P7 |
-| E22 | Meer informatie over gerechten op de overzichtspagina | Could | P8 |
-| E23 | Meer informatie over gerechten op de betaalpagina | Could | P8 |
-| E24 | Terug naar de gerechten kunnen gaan als je er op drukt in de winkelmandpagina | Could | I1 |
-| E25 | Filter op "niet pittig" en "vegetarisch". | Could | I1 |
+| E22 | Meer informatie over gerechten op de overzichtspagina | Could | P7 |
+| E23 | Er kan meer info van de gerechten op de winkelmandpagina staan | Could | P9 |
+| E24 | Meer informatie over gerechten op de betaalpagina | Could | P9 |
+| E25 | Terug naar de gerechten kunnen gaan als je er op drukt in de winkelmandpagina | Could | I1 |
 | E26 | Een hoofdpagina toevoegen | Could | P1 |
 | E27 | Productverdeling veranderen | Could | Inspiratie bezorgapps |
 | E28 | Een pittigheidsmeting per pittig gerecht | Could | P3 |
