@@ -1,5 +1,5 @@
 # Stap 4: Prototype
-# Dit document wordt nog  aangepast en is nog niet afgerond.
+# Dit document wordt nog aangepast en is nog niet afgerond.
 
 | Project | Opdrachtgever | Team |
 | --- | --- | --- |
