@@ -70,8 +70,8 @@ Bovendien hebben wij 4 personen een prototype laten testen: 3 personen die overe
 | P4 | Emoticons gebruiken bij de gerechten kunnen verwarrend zijn | docs/testrapport.md (P1) |
 | P5 | Een filtersysteem voor gerechten is aangeraden | docs/testrapport.md (P1) |
 | P6 | Het zou handig zijn om naar de pagina's van bepaalde gerechten te gaan als er op gedrukt wordt binnen de winkelmandpagina | docs/testrapport.md (P2) |
-| P7 | Er kan meer informatie staan op de overzichtspagina | docs/testrapport.md (P3) |
-| P8 | Meer informatie over de gerechten kan worden vertoond bij de winkelmandpagina en betaalpagina | docs/testrapport.md (3) |
+| P7 | Er kan meer informatie staan op de overzichtspagina (gerechten + algemeen) | docs/testrapport.md (P3) |
+| P8 | Meer informatie over de gerechten kan worden vertoond bij de winkelmandpagina | docs/testrapport.md (3) |
 | P9 | Meer informatie over de gerechten kan worden vertoond de betaalpagina | docs/testrapport.md (P3) |
 | P10 | Het verwijderen van gerechten is aangeraden als de klant zijn bestelling wil aanpassen | docs/testrapport.md (P3) |
 | P11 | De proefpersoon vond dat er een lijst allergenen handig zou zijn als er naar een gerecht werd bekeken binnen de detailpagina | docs/testrapport.md (P3) |
@@ -84,6 +84,7 @@ Bovendien hebben wij 4 personen een prototype laten testen: 3 personen die overe
 | P18 | De naam van de kom aanpassen knop zou kunnen worden aangepast | docs/testrapport.md (P4) |
 
 ### Voor wie ontwerpen we?
+Hieronder vindt u de personages die bedacht waren gebaseerd op de personen en resultaten van de testing:
 
 **Persona 1: Sanne (19), student**
 Sanne bestelt op vrijdagavond met huisgenoten. Ze heeft honger en weinig geduld. Ze kiest bijna altijd dezelfde ramen.

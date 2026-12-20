@@ -1,13 +1,15 @@
 # Stap 5: test
 
 Dit rapport bevat de resultaten van **Testronde 1** (Figma-prototype, week 1) en **Testronde 2**
-(live app op Plesk, week 7). Test met **externe proefpersonen**, dus niet met je eigen groepsleden,
-en altijd op een **telefoon**.'
+(live app op Plesk, week 7) en wordt getest met **externe proefpersonen**.
+
+**Hoewel het de beste methode was om met de telefoon de prototype te testen waren er toch computers gebruikt, maar dit weinig verschil in de testresultaten.**
 
 **Dev note:** tot nu toe (08/12/2026) is alleen het eerste testronde gemaakt.
 
-## Testprotocol
+## Testprotocol bij testing
 
+### Voor de afnemer:
 - Leg het doel uit: je test de app, niet de proefpersoon.
 - Vraag de proefpersoon **hardop te denken**.
 - **Niet voorzeggen** en niet helpen: noteer waar iemand vastloopt.
@@ -26,13 +28,13 @@ en altijd op een **telefoon**.'
 | T4 | De tester biedt bepaalde methodes (programmertalen, programma's) voor het maken van het project | Dit wordt met de team besproken.|
 | T5 | De tester maakt overige commentaar (bijv. de naam van de prototype, de bedoeling van de prototype, enz.) | De beslissingen over deze keuzes zijn niet afhankelijk van YamYam Convenience, maar van de klant zelf. |
 
-**Nadat deze scenario's met de team werd besproken, is het onze nummer 1 prioriteit om deze met de klant in overleg te komen. Ongeacht of wij het met de klant het wel of niet mee eens zijn, de klant is koning en moeten wij hen keuzes respecteren en toepassen in het prototype en/of eindproduct.**
+**Nadat deze scenario's met de team werd besproken, is het onze nummer 1 prioriteit om deze met de klant in overleg te komen wanneer het tot ons mogelijk is. Ongeacht of wij het met de klant het wel of niet mee eens zijn, moeten wij de keuzes van de klant respecteren en toepassen in het prototype en/of eindproduct.**
 
 ---
 
 ## Testronde 1: Figma-prototype
 
-### Waarschuwing: Alle beslissingen gemaakt binnen dit gedeelte zijn nog niet goedgekeurd door de klant. Alle veranderingen worden met de opdrachtgever besproken.
+### Waarschuwing: Alle beslissingen gemaakt binnen dit gedeelte zijn nog niet goedgekeurd door de klant. Alle veranderingen moeten uiteindelijk met de opdrachtgever worden besproken.
 
 **Afgenomen door:** Nicolas Szczepanek
 
@@ -40,7 +42,7 @@ en altijd op een **telefoon**.'
 
 | # | Volledige naam | Leeftijd / achtergrond | Apparaat | Extern? | Extra commentaar |
 | --- | --- | --- | --- | --- | --- |
-| P1 | Maarten Tacoma | 45 | computer | ja | Extra toevoeging |
+| P1 | Maarten Tacoma | 45 | computer | ja | Extra toevoegpersoon |
 | P2 | Senna Klijn | 21 | computer | ja | - |
 | P3 | Nick Wijmans | 23 | computer | ja | - |
 | P4 | Liever Anoniem | Artiest | computer | ja | - |
@@ -67,18 +69,18 @@ en altijd op een **telefoon**.'
 
 <br>
 
-### Bevindingen en vervolgacties onderzoek P2
+### Bevindingen en vervolgacties onderzoek P1
 
 | Bevinding | Ernst (hoog/laag) | Actie of ontwerpbesluit | Issue / PR |
 | --- | --- | --- | --- |
 | #4 | hoog |  Hiermee zijn wij mee eens en wordt dit z.s.m. bij de allereerste prototype toegevoegd.  | #TC_PR1 |
 | #5 | hoog |  Deze kan makkelijk worden toegevoegd en is meestal standaard bij websites.  | #TC_PR2 |
-| #7 | laag |  Hier zijn onzekerheden over.  | - |
-| #8 | laag |  Hier zijn onzekerheden over.  | - |
+| #7 | laag |  Wij twijfelen om dit toe te voegen.   | #TC_PR3 |
+| #8 | laag |  Wij weten niet of wij het functie kunnen toevoegen voor de inleveringstijd.  | #TC_PR4 |
 
 ### Conclusie en gemaakte keuzes
 
-Een aantal verzoeken worden toegevoegd, maar niet alles i.v.m. onzekerheden
+Een aantal verzoeken zijn zekert toegevoegd te worden, maar niet alles i.v.m. onzekerheden
 
 ---
 
@@ -100,7 +102,7 @@ Een aantal verzoeken worden toegevoegd, maar niet alles i.v.m. onzekerheden
 
 | Bevinding | Ernst (hoog/laag) | Actie of ontwerpbesluit | Issue / PR |
 | --- | --- | --- | --- |
-| #2 | hoog | Dit is makkelijk te doen.  | #KL_PR1 |
+| #2 | hoog | Wij kunnen dit makkelijk toevoegen.  | #KL_PR1 |
 
 ### Conclusie en gemaakte keuzes
 
@@ -136,13 +138,13 @@ De vraag van mw. Klijn wordt ingevoerd.
 
 | Bevinding | Ernst (hoog/laag) | Actie of ontwerpbesluit | Issue / PR |
 | --- | --- | --- | --- |
-| #5 | hoog | Dit is te doen.  | #WM_PR1 |
-| #6 | hoog | Dit is te doen.  | #WM_PR2 |
-| #7 | hoog | Dit is te doen.  | #WM_PR3 |
-| #8 | hoog | Na een beetje moeite is dit mogelijk.  | #WM_PR4 |
-| #9 | hoog | Het is erg handig en slim om dit toe te voegen.  | #WM_PR5 |
-| #10 | laag | Er zijn hier onzekerheden over.  | #WM_PR5 |
-| #11 | laag | Er zijn hier onzekerheden over.  | #WM_PR6 |
+| #5 | hoog | Dit is voor ons bereikbaar.  | #WM_PR1 |
+| #6 | hoog | Voor ons is dit eis mogelijk.  | #WM_PR2 |
+| #7 | hoog | Dit is een standaardfunctie bij webshops, dus wij gaan akkoord met deze eis.  | #WM_PR3 |
+| #8 | hoog | Dit is mogelijk voor ons te doen met goede denkkracht en teamwork.  | #WM_PR4 |
+| #9 | hoog | Het is erg handig en slim om dit toe te voegen, vooral voor degenen die allergieën hebben.  | #WM_PR5 |
+| #10 | laag | Er zijn twijfels hierover, omdat wij niet weten of de klant hiermee akkoord gaat.  | #WM_PR6 |
+| #11 | laag | Wij twijfelen hierover, omdat een GPS-systeem voor ons wellicht niet mogelijk is.  | #WM_PR7 |
 
 ### Conclusie en gemaakte keuzes
 
@@ -163,7 +165,7 @@ De meeste verzoeken van mr. Wijmans kunnen definitef worden toegevoegd, maar er 
 | #2 | De winkelwagenknop moet klikbaar lijken (tekst toevoegen, knopvorm geven) | negatief | T1 |
 | #3 | Bestel opnieuw knop is onhandig | negatief | T1 |
 | #4 | De anonieme persoon geeft aan dat er aan de onderkant van de pagina nog iets kan worden toegevoegd als er nog plek is | neutraal | T1 |
-| #5 | De opties voor het toevoegen van een naam, email en telefoonnummer bij het bestelpagina zou handig zijn, volgens de proefpersoon | negatief | T2 |
+| #5 | De opties voor het toevoegen van een naam, email en telefoonnummer bij het bestelpagina zou handig zijn volgens de proefpersoon | negatief | T2 |
 | #6 | Naam kom aanpassen knop kan worden veranderd | negatief | T1 |
 
 <br>
@@ -172,15 +174,16 @@ De meeste verzoeken van mr. Wijmans kunnen definitef worden toegevoegd, maar er 
 
 | Bevinding | Ernst (hoog/laag) | Actie of ontwerpbesluit | Issue / PR |
 | --- | --- | --- | --- |
-| #2 | hoog | Dit is makkelijk te doen.  | #AN_PR1 |
-| #3 | laag | Er zijn onzekerheden of dit wel of niet moet worden verwijderd.  | - |
-| #4 | hoog | Dit kan worden toegevoegd. | #AN_PR2 |
-| #5 | hoog | Dit is erg handig. | #AN_PR3 |
-| #6 | hoog | Het naam aanpassen hiervan is wel mogelijk. | #AN_PR4 |
+| #1 | hoog | Dit is een basisstandaard, dus wordt het toegevoegd.  | #AN_PR1 |
+| #2 | hoog | Voor ons is dit makkelijk te doen, vooral omdat er ons al verteld is wat wij moeten doen.  | #AN_PR2 |
+| #3 | laag | Er zijn onzekerheden of dit wel of niet moet worden verwijderd aangezien mensen uit onderzoek hen vaste bestelling vaak opnieuw willen bestellen.  | #AN_PR3 |
+| #4 | laag | Als er plek is om onder iets toe te voegen, wordt het toegevoegd, maar wij weten niet precies wat er onder zou kunnen staan. | #AN_PR4 |
+| #5 | hoog | Dit is een standaard bij webshops. Dit wordt hierdoor naar het project toegevoegd.  | #AN_PR5 |
+| #6 | hoog | Het naam aanpassen hiervan is voor ons mogelijk. | #AN_PR6 |
 
 ### Conclusie en gemaakte keuzes
 
-Van het anonieme proefpersoon kunnen de meeste dingen wel worden toegevoegd, alleen zijn er onzekerheden bij een verzoek.
+Van het anonieme proefpersoon kunnen de meeste dingen wel worden toegevoegd, alleen blijven er onzekerheden bij een aantal verzoeken.
 
 ---
 
